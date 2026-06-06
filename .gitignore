@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+.env
+.venv
+
+data/raw/
+data/temp/
+
+.vscode/
+
+.DS_Store
+
+*.parquet
+*.feather
