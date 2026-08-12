@@ -1,0 +1,51 @@
+File: /home/administrateur/projects/estp-advanced-python-2026/data/polyco.parquet
+Shape: (41149, 14)
+Data types:
+annee            str
+nc8              str
+ngp9             str
+a17              str
+a38              str
+a129             str
+cp_frev1         str
+cp_frev2_1       str
+nes114           str
+ctc_irev4        str
+nst2007          str
+declarable       str
+declarable_12    str
+declarable_13    str
+dtype: object
+
+File: /home/administrateur/projects/estp-advanced-python-2026/data/geo_nomenclatures.parquet
+Shape: (281, 5)
+Data types:
+PYOD         str
+Lib_pays     str
+zone         str
+sous_zone    str
+pays         str
+dtype: object
+
+File: /home/administrateur/projects/estp-advanced-python-2026/data/detailed/exped/part-0.parquet
+Shape: (24708532, 6)
+Data types:
+flux          str
+period     object
+nc8           str
+payp          str
+pyod          str
+valeur    float64
+dtype: object
+
+File: /home/administrateur/projects/estp-advanced-python-2026/data/detailed/intro/part-0.parquet
+Shape: (14411418, 6)
+Data types:
+flux          str
+period     object
+nc8           str
+payp          str
+pyod          str
+valeur    float64
+dtype: object
+
